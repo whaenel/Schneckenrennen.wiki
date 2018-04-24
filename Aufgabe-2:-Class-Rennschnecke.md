@@ -1,4 +1,5 @@
-Implementieren sie eine Klasse Rennschnecke, die auf der anstrakten Klasse Schnecke basiert und die 
+Implementieren sie eine Klasse Rennschnecke, die auf der anstrakten Klasse 
+Schnecke basiert und die 
 Methode krieche implementiert, mit folgenden Randbedingungen:
 
     Lege in der Klasse "Rennschnecke" eine Methode "krieche()" an, welche die Schnecke abhängig von ihrer Maximalgeschwindigkeit 
