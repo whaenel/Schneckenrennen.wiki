@@ -1,0 +1,1 @@
+Erzeuge in der Classe Schnecke alle getter und setter Methoden (Achtung: final Attribute brauchen keine setter)
